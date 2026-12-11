@@ -99,3 +99,14 @@ a#back {
     padding: 1vw;
     z-index: 100;
 }
+
+div#title {
+    display: inline-block;
+    top: 0.5vw;
+    background-color: var(--color-y);
+    font-size: x-large;
+    margin: 1vw;
+    margin-bottom: 0;
+    padding: 1vw;
+    color: black;
+}
